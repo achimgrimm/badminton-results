@@ -16,7 +16,7 @@
   "dependencies": {
     "@supabase/supabase-js": "^2.120.0",
     "cheerio": "^1.2.0",
-    "marked": "^18.4.0"
+    "marked": "^18.4.1"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
